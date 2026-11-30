@@ -31,6 +31,7 @@ Motor: **Microsoft SQL Server 2019+** | Base de datos: `Restobar_Oasis_21`
 | 7 | `SQLQuery_7.sql` | **Validación completa** — salud del sistema, consistencia de datos y resumen financiero | Paso 5 |
 | 8 | `SQLQuery_8.sql` | **Ampliación de datos** — más productos, insumos, proveedores y ventas masivas (6 meses) | Paso 4 |
 | 9 | `SQLQuery_9.sql` | **Multi-canal** — habilita pedidos LLEVAR y DOMICILIO con constraint de integridad | Paso 8 |
+| 10| `22restobar_oasis_colab.py` | **Instalación base Google Collab** —Py para google Collab | — |
 
 > **Nota sobre los pasos 3 y 4:** el paso 4 usa `CREATE OR ALTER TRIGGER` y por tanto *reemplaza* los triggers del paso 3. Si ejecutas ambos, el resultado es correcto. Si solo ejecutas uno, elige el **paso 4** ya que es la versión más completa.
 
